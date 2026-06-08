@@ -1,0 +1,6 @@
+@BrickMart.API_HostAddress = http://localhost:5116
+
+GET {{BrickMart.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

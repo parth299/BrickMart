@@ -1,0 +1,191 @@
+########################################
+# Build Results
+########################################
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+########################################
+# .NET Publish Outputs
+########################################
+publish/
+wwwroot/dist/
+wwwroot/build/
+
+########################################
+# User-specific Files
+########################################
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+########################################
+# Visual Studio
+########################################
+.vs/
+
+########################################
+# Visual Studio Code
+########################################
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+########################################
+# JetBrains Rider / ReSharper
+########################################
+.idea/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+########################################
+# NuGet
+########################################
+packages/
+*.nupkg
+*.snupkg
+*.nuspec
+
+# NuGet Package Restore
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+########################################
+# Logs
+########################################
+*.log
+logs/
+Log/
+Logs/
+
+########################################
+# Test Results
+########################################
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+########################################
+# BenchmarkDotNet
+########################################
+BenchmarkDotNet.Artifacts/
+
+########################################
+# Entity Framework
+########################################
+*.mdf
+*.ldf
+
+########################################
+# ASP.NET Scaffolding
+########################################
+ScaffoldingReadMe.txt
+
+########################################
+# Local Databases
+########################################
+*.db
+*.sqlite
+*.sqlite3
+
+########################################
+# Generated Files
+########################################
+Generated/
+*.generated.cs
+
+########################################
+# Azure
+########################################
+PublishProfiles/
+*.publishsettings
+
+########################################
+# IIS Express
+########################################
+iisexpress/
+
+########################################
+# Node.js (if frontend tooling is added)
+########################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+########################################
+# Environment Files
+########################################
+.env
+.env.*
+appsettings.Development.json
+secrets.json
+
+########################################
+# OS Files
+########################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+########################################
+# Temporary Files
+########################################
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+########################################
+# GitHub / CI Artifacts
+########################################
+coverage/
+.coverage/
+coverage-report/
+
+########################################
+# DotNet Watch
+########################################
+.dotnet/
+
+########################################
+# Local Tool Manifest Cache
+########################################
+.config/dotnet-tools.json.bak
+
+########################################
+# Cake Build
+########################################
+tools/**
+!tools/packages.config
+
+########################################
+# SonarQube
+########################################
+.sonarqube/
+
+########################################
+# NCrunch
+########################################
+*.ncrunch*
+.*crunch*.local.xml
+
+########################################
+# StyleCop
+########################################
+StyleCopReport.xml
